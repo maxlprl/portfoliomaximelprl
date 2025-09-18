@@ -1,0 +1,79 @@
+/* RESET */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: "Segoe UI", Arial, sans-serif; background: #f9f9f9; color: #333; line-height: 1.6; }
+
+/* HEADER */
+header { background: linear-gradient(135deg, #222, #444); color: #fff; padding: 40px 20px; text-align: center; }
+header h1 { font-size: 2.5rem; margin-bottom: 10px; }
+header nav { margin-top: 15px; }
+header nav a { color: #fff; margin: 0 15px; text-decoration: none; font-weight: bold; transition: color 0.3s; }
+header nav a:hover { color: #ff9800; }
+
+/* SECTIONS */
+section { padding: 60px 20px; max-width: 1000px; margin: auto; }
+section h2 { font-size: 2rem; margin-bottom: 20px; color: #222; border-bottom: 2px solid #ff9800; display: inline-block; }
+
+/* ABOUT */
+#about p { font-size: 1.1rem; }
+
+/* PROJETS */
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+.card { background: #fff; padding: 20px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); text-align: center; transition: transform 0.2s; }
+.card:hover { transform: translateY(-5px); }
+.card button { margin-top: 15px; padding: 10px 20px; border: none; background: #ff9800; color: white; border-radius: 5px; cursor: pointer; transition: background 0.3s; }
+.card button:hover { background: #e68900; }
+
+/* COMPÉTENCES */
+.skills-list { list-style: none; display: flex; flex-wrap: wrap; gap: 15px; margin-top: 15px; }
+.skills-list li { background: #ff9800; color: #fff; padding: 10px 15px; border-radius: 20px; }
+
+/* CONTACT */
+form { display: flex; flex-direction: column; gap: 15px; max-width: 500px; margin: auto; }
+input, textarea { padding: 12px; border: 1px solid #ccc; border-radius: 5px; font-size: 1rem; }
+button[type="submit"] { background: #037a09; color: #fff; border: none; padding: 12px; cursor: pointer; border-radius: 5px; transition: background 0.3s; }
+button[type="submit"]:hover { background: #ff9800; }
+
+/* FOOTER */
+footer { background: #222; color: #fff; text-align: center; padding: 15px; margin-top: 40px; }
+
+/* Bouton Dark Mode */
+#darkModeToggle {
+  margin-top: 15px;
+  padding: 8px 15px;
+  background: #ff9800;
+  border: none;
+  color: #fff;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+#darkModeToggle:hover {
+  background: #e68900;
+}
+
+/* Dark Mode */
+body.dark-mode {
+  background: #121212;
+  color: #e0e0e0;
+}
+body.dark-mode header {
+  background: linear-gradient(135deg, #111, #333);
+}
+body.dark-mode section h2 {
+  color: #ff9800;
+  border-bottom: 2px solid #555;
+}
+body.dark-mode .card {
+  background: #1e1e1e;
+  color: #ddd;
+}
+body.dark-mode footer {
+  background: #111;
+}
+body.dark-mode .timeline {
+  border-left: 3px solid #888;
+}
+body.dark-mode .timeline-item::before {
+  background: #888;
+}
